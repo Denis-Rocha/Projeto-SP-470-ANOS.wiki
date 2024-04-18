@@ -1,1 +1,2 @@
-Welcome to the Projeto-SP-470-ANOS wiki!
+Animal Rescue é um jogo onde um comerciante ilegal de animais tem uma missão de capturar os 7 maiores e mais exóticos da historia de São Paulo, onde ele ira viajar no tempo em momentos históricos da cidade. Ele passara por cinco pontos históricos e enfrentara inimigos marcantes de cada fase como o lendário rei leão. 
+ 
