@@ -18,13 +18,10 @@ Feirante: João Alexandre
 - Responsáveis: Lucas Carvalho e Denis Rocha
 
 
-## Fase 3 e Fase 4
-### Locais: <br>
-- Fase 3 Aquário<br>
-- Fase 4: Zoológico
+## Fase 3: Aquário 
+- Personagens: Comerciante ilegal, Sapo, Pereca Trepadora e Serreia
+Descrição: Ao iniciar a fase o você entrar no aquário o Comerciante ileal de animais tem que capturar os animais (Sapo e Pereca Trepadora) ao captura-las o personagem principal recebera um código servira para o personagem atravessará um caminho de pedras (Cada pedra terá um número individual) onde terá que achar a pedra respectiva ao número apresentado no código enquanto fugira de uma serreia.
 
-- Responsáveis: Lucas Noel e Isabella Correia
-
-## Fase Final
-### Local:<br>
-- Fase final: Cemitério de Perus 
+## Fase 4: Zoológico
+- Personagens:  Comerciante ilegal, Sapo, Onça parda e Leão 
+Descrição: Ao iniciar a fase o comerciante ficara preso em uma jaula com os seguintes animais (Sapo e Pereca Trepadora  
