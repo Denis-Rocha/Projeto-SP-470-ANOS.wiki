@@ -25,6 +25,7 @@ Feirante: João Alexandre
 - **Personagens**: Comerciante ilegal, Sapo, Perereca Trepadora e Sereia
 - **Descrição**: Ao iniciar a fase o você entrar no aquário o Comerciante ilegal de animais terá que capturar os animais (Sapo e Pereca Trepadora) ao captura-las o personagem principal recebera um código servira para o personagem principal vai ter que atravessará um caminho de pedras onde cada pedra terá um número e ao jogador principal terá que pisar nas pedras com o número respectivo ao código para passar de fase e enquanto isso ele será caçado por uma sereia sendo seu objectivo ir para próxima fase.
 - **Música**: 
+Exaltasamba - Te amo como nunca amei ninguém (Karaokê)
 
 
 
@@ -32,7 +33,7 @@ Feirante: João Alexandre
 
 - Personagens:  Comerciante ilegal, Sapo, Onça parda e Leão 
 - Descrição: Ao iniciar a fase o comerciante ficara preso em uma jaula com uma variedade de animais (Sapo, Onça parda e Leão) onde o objectivo do Comerciante ilegal será fugir da jaula onde ao o personagem principal terá que ligar alguns fios na ordem que a energia está correndo para abrir a porta e sair da jaula enquanto ele fugira do Rei Leão. 
-- **Música**: 
+- **Música**: Beat instrumental-BDA batalha da aldeia #15
 
 - Responsáveis: Lucas Noel e Isabella Correia <br>
 
