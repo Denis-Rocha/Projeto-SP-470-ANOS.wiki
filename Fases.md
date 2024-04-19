@@ -40,5 +40,6 @@ Exaltasamba - Te amo como nunca amei ninguém (Karaokê)
 ## Fase Final: Cemitério de Perus
 
 - Personagens: Comerciante ilegal, Corpo Seco, Galinha, Beija-Flor, Coruja, Sapo, Perereca Trepadora, Sereia, Onça parda e Leão 
-- Descrição: Quando o jogador chegar na fase final, poderá escolher entre ter todos os animais e fazer uma batalha contra o corpo seco ou salvar os animais, assim assumindo o corpo seco para derrotar o comerciante ilegal, no caso estaria programado para o comerciante perder em ambas opções, assim os animais sendo salvos nos dois finais.
+- Descrição: Quando o jogador chegar na fase final, poderá escolher entre ir para o lado mais ganancioso e ter todos os animais e fazer uma batalha contra o corpo seco (que levara ao contrabandista a morte dele) ou salvar os animais, assim assumindo a identidade do corpo seco para derrotar o comerciante ilegal, que ao fazer isso você irá voltar no passado antes de se tornar um comerciante ilegal fazendo que o próprio possa recomeçar, sendo de certa forma fazendo que os animais ficam livres e a salvo e que o comerciante possa ter ou uma redenção ou  que ele fracasse em seu plano.
+
 
