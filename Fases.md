@@ -22,7 +22,7 @@ Feirante: João Alexandre
 ### Locais: <br>
 - **Fase 3: Aquário**
 
-- **Personagens**: Comerciante ilegal, Sapo, Pereca Trepadora e Serreia
+- **Personagens**: Comerciante ilegal, Sapo, Perereca Trepadora e Sereia
 - **Descrição**: Ao iniciar a fase o você entrar no aquário o Comerciante ilegal de animais terá que capturar os animais (Sapo e Pereca Trepadora) ao captura-las o personagem principal recebera um código servira para o personagem principal vai ter que atravessará um caminho de pedras onde cada pedra terá um número e ao jogador principal terá que pisar nas pedras com o número respectivo ao código para passar de fase e enquanto isso ele será caçado por uma sereia sendo seu objectivo ir para próxima fase.
 - **Música**: 
 
@@ -34,5 +34,10 @@ Feirante: João Alexandre
 - Descrição: Ao iniciar a fase o comerciante ficara preso em uma jaula com uma variedade de animais (Sapo, Onça parda e Leão) onde o objectivo do Comerciante ilegal será fugir da jaula onde ao o personagem principal terá que ligar alguns fios na ordem que a energia está correndo para abrir a porta e sair da jaula enquanto ele fugira do Rei Leão. 
 - **Música**: 
 
-- Responsáveis: Lucas Noel e Isabella Correia 
+- Responsáveis: Lucas Noel e Isabella Correia <br>
+
+## Fase Final: Cemitério de Perus
+
+- Personagens: Comerciante ilegal, Corpo Seco, Galinha, Beija-Flor, Coruja, Sapo, Perereca Trepadora, Sereia, Onça parda e Leão 
+- Descrição: Quando o jogador chegar na fase final, poderá escolher entre ter todos os animais e fazer uma batalha contra o corpo seco ou salvar os animais, assim assumindo o corpo seco para derrotar o comerciante ilegal, no caso estaria programado para o comerciante perder em ambas opções, assim os animais sendo salvos nos dois finais.
 
