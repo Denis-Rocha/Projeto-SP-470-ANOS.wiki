@@ -15,7 +15,7 @@ Bololo Haha: Mc Bin Laden
 - **Música**<br>
 Feirante: João Alexandre
 
-- Responsáveis: Lucas Carvalho e Denis Rocha
+- Responsáveis: Denis Rocha e Isabella Correia
 
 
 ## Fases 3 e Fase 4: 
@@ -35,7 +35,7 @@ Exaltasamba - Te amo como nunca amei ninguém (Karaokê)
 - Descrição: Ao iniciar a fase o comerciante ficara preso em uma jaula com uma variedade de animais (Sapo, Onça parda e Leão) onde o objectivo do Comerciante ilegal será fugir da jaula onde ao o personagem principal terá que ligar alguns fios na ordem que a energia está correndo para abrir a porta e sair da jaula enquanto ele fugira do Rei Leão. 
 - **Música**: Beat instrumental-BDA batalha da aldeia #15
 
-- Responsáveis: Lucas Noel e Isabella Correia <br>
+- Responsáveis: Gabriel Toledo e Lucas Noel <br>
 
 ## Fase Final: Cemitério de Perus
 
