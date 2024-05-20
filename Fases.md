@@ -29,7 +29,7 @@ Exaltasamba - Te amo como nunca amei ninguém (Karaokê)
 
 
 
-### Fase 4: Zoológico
+- **Fase 4: Zoológico**
 
 - Personagens:  Ex-comerciante ilegal, Sapo, Onça parda e Leão 
 - Descrição: Ao iniciar a fase o comerciante ficara preso em uma jaula com uma variedade de animais (Sapo, Onça parda e Leão) onde o objetivo do Comerciante ilegal será fugir da jaula onde ao o personagem principal terá que ligar alguns fios na ordem que a energia está correndo para abrir a porta e sair da jaula enquanto ele fugira do Rei Leão. 
