@@ -1,7 +1,8 @@
 # Personagens:
 - **Comerciante ilegal de animais (Gabigol)**<br>
-Jhon é um comerciante ilegal, ele caça e vende os animais mais valiosos da história de São Paulo, sua principal habilidade é ser sorrateiro, por onde passa ele tenta não deixar marcas, mas sempre é caçado pelas figuras locais. <br>
+Gabigol é um comerciante ilegal, ele caça e vende os animais mais valiosos da história de São Paulo, sua principal habilidade é ser sorrateiro, por onde passa ele tenta não deixar marcas, mas sempre é caçado pelas figuras locais. <br>
 - **Corpo Seco**<br>
+Monstro protetor do cemitério de Perus, que sacrifica os animais durante todas as épocas na história de São Paulo
 - **Coruja**<br>
 Essa é uma coruja imortal, que vive na pinacoteca de São Paulo desde a sua construção.
 - **Beija Flor**<br>
