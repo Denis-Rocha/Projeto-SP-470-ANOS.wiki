@@ -23,13 +23,16 @@
 ![image](https://github.com/Denis-Rocha/Projeto-SP-470-ANOS/assets/127851983/b1d0984c-3563-4f16-a482-d7b08f151efe) <br>
 
 **Sapo** <br>
+![image](https://github.com/Denis-Rocha/Projeto-SP-470-ANOS/assets/127851983/874df450-9c15-432d-a051-52ac3c24a144) <br>
 
 **Onça parda** <br>
 ![image](https://github.com/Denis-Rocha/Projeto-SP-470-ANOS/assets/127851983/44bdcb9c-0f81-4d3c-982d-8fad2a7dce43) <br>
 
 **Rei Leão** <br>
+![image](https://github.com/Denis-Rocha/Projeto-SP-470-ANOS/assets/127851983/b747ab7b-5690-49d7-b426-b41308641df1) <br>
 
 **Policial** <br>
 ![image](https://github.com/Denis-Rocha/Projeto-SP-470-ANOS/assets/127851983/5841b116-77ad-448a-992c-b03885ca2da4) <br>
 
 **Vendedor de galinhas** <br>
+![image](https://github.com/Denis-Rocha/Projeto-SP-470-ANOS/assets/127851983/adb8fabb-380c-4139-b37e-66f1fd332e3f)
