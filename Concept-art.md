@@ -2,7 +2,8 @@
 ![mercadao](https://github.com/Denis-Rocha/Projeto-SP-470-ANOS/assets/127851983/6e481b01-2a8f-4de7-974e-08ca8872623f)
 ![image](https://github.com/Denis-Rocha/Projeto-SP-470-ANOS/assets/127851983/573121a4-9a1d-442b-bb6b-f91058fad547)
 ![image](https://github.com/Denis-Rocha/Projeto-SP-470-ANOS/assets/127851983/9061930b-6d23-4c7b-9dd9-454586605a6f)
-![image](https://github.com/Denis-Rocha/Projeto-SP-470-ANOS/assets/127851983/783b62c2-c47a-416a-9380-c33928c46398) <br>
+![image](https://github.com/Denis-Rocha/Projeto-SP-470-ANOS/assets/127851983/783b62c2-c47a-416a-9380-c33928c46398) 
+![WhatsApp Image 2024-05-24 at 21 28 28](https://github.com/Denis-Rocha/Projeto-SP-470-ANOS/assets/129121307/f6166092-cd6b-45cb-96dd-d4a683f170be)<br>
 # Personagens
 **Ex Comerciante ilegal de animais (Gabigol)** <br>
 ![comerciante](https://github.com/Denis-Rocha/Projeto-SP-470-ANOS/assets/127851983/07e29f24-b1ab-42b5-a64d-697e2821de57) <br>
