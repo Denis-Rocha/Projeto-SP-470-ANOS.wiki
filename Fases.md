@@ -5,7 +5,7 @@
 ### Fase 1: Pinacoteca<br>
 - **Personagens**: Ex-comerciante ilegal, Coruja, Beija Flor e policial<br>
 **Descrição**: No início, o chefe e o ex-comerciante descobrem uma máquina do tempo, com isso querem se usar disso usando ela para viajar por pontos históricos e resgatar os animais mais valiosos de São Paulo.
-Nessa primeira fase, o jogador tem que procurar a coruja e o beija-flor que estão escondidos dentro da Pinacoteca, quando ele os encontra, surge o policial, e então eles entram em um labirinto, ao final do labirinto ele entra na máquina do tempo para a próxima fase.<br>
+Nessa primeira fase, o jogador tem que procurar a coruja e o beija-flor que estão escondidos dentro da Pinacoteca, quando ele os encontra, surge o policial, e então eles entram nas passarelas da pinacoteca, até encontrar e entrar na máquina do tempo para a próxima fase.<br>
 - **Música**<br>
 Bololo Haha: Mc Bin Laden
 
