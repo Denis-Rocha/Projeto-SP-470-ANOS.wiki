@@ -29,6 +29,6 @@ https://drive.google.com/drive/folders/1gJ036X5ru_5vaLg-C_DB-1nPHPyHefX-?usp=sha
 
 # Responsáveis
 
-Modelagem das passarelas e código: Denis Rocha Lemos
-Modalagem das salas de exposições: Isabella Correia de Souza
-Modelagem dos prédios e escadas: Em total conjunto
+Modelagem das passarelas e código: Denis Rocha Lemos <br>
+Modalagem das salas de exposições: Isabella Correia de Souza <br>
+Modelagem dos prédios e escadas: Em total conjunto 
