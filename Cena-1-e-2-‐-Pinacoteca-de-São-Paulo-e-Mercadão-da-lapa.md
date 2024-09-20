@@ -27,8 +27,3 @@ https://drive.google.com/drive/folders/1gJ036X5ru_5vaLg-C_DB-1nPHPyHefX-?usp=sha
 ### Carregar tela de fim de jogo ao entrar na máquina do tempo <br>
 ![image](https://github.com/Denis-Rocha/Projeto-SP-470-ANOS/assets/127851983/985e57f3-f894-4f04-8ef4-49a75411df88) <br>
 
-# Responsáveis
-
-Modelagem das passarelas e código: Denis Rocha Lemos <br>
-Modalagem das salas de exposições: Isabella Correia de Souza <br>
-Modelagem dos prédios e escadas: Em total conjunto 
